@@ -1,0 +1,35 @@
+2025-11-05T08:42:22.855124Z  INFO tailwindcss_oxide::scanner: Provided sources:
+2025-11-05T08:42:22.855398Z  INFO tailwindcss_oxide::scanner: Source: PublicSourceEntry { base: "/var/www/html/rag-agent", pattern: "**/*", negated: false }
+2025-11-05T08:42:22.855618Z  INFO tailwindcss_oxide::scanner: Optimized sources:
+2025-11-05T08:42:22.855762Z  INFO tailwindcss_oxide::scanner: Source: Auto { base: "/var/www/html/rag-agent" }
+2025-11-05T08:42:22.858991Z  INFO get_files: tailwindcss_oxide::scanner: enter
+2025-11-05T08:42:22.859258Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: enter
+2025-11-05T08:42:22.860379Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "/var/www/html/rag-agent/src"
+2025-11-05T08:42:22.860744Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "/var/www/html/rag-agent/src/app"
+2025-11-05T08:42:22.861159Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "/var/www/html/rag-agent/src/app/layout.tsx"
+2025-11-05T08:42:22.861381Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "/var/www/html/rag-agent/src/app/globals.css"
+2025-11-05T08:42:22.861573Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "/var/www/html/rag-agent/src/app/page.tsx"
+2025-11-05T08:42:22.861756Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "/var/www/html/rag-agent/src/components"
+2025-11-05T08:42:22.861999Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "/var/www/html/rag-agent/src/components/MessageBubble.tsx"
+2025-11-05T08:42:22.862265Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "/var/www/html/rag-agent/postcss.config.mjs"
+2025-11-05T08:42:22.862624Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "/var/www/html/rag-agent/tsconfig.json"
+2025-11-05T08:42:22.862870Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "/var/www/html/rag-agent/eslint.config.mjs"
+2025-11-05T08:42:22.862915Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "/var/www/html/rag-agent/public"
+2025-11-05T08:42:22.862995Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "/var/www/html/rag-agent/public/vercel.svg"
+2025-11-05T08:42:22.863027Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "/var/www/html/rag-agent/public/window.svg"
+2025-11-05T08:42:22.863061Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "/var/www/html/rag-agent/public/next.svg"
+2025-11-05T08:42:22.863092Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "/var/www/html/rag-agent/public/globe.svg"
+2025-11-05T08:42:22.863122Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "/var/www/html/rag-agent/public/file.svg"
+2025-11-05T08:42:22.863180Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "/var/www/html/rag-agent/package.json"
+2025-11-05T08:42:22.863221Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "/var/www/html/rag-agent/README.md"
+2025-11-05T08:42:22.863253Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: Discovering "/var/www/html/rag-agent/next.config.ts"
+2025-11-05T08:42:22.863958Z  INFO get_files:scan_sources: tailwindcss_oxide::scanner: exit
+2025-11-05T08:42:22.869854Z  INFO get_files: tailwindcss_oxide::scanner: exit
+2025-11-05T08:42:22.869962Z  INFO get_globs: tailwindcss_oxide::scanner: enter
+2025-11-05T08:42:22.869976Z  INFO get_globs:scan_sources: tailwindcss_oxide::scanner: enter
+2025-11-05T08:42:22.870745Z  INFO get_globs:scan_sources: tailwindcss_oxide::scanner: Discovering "/var/www/html/rag-agent/src"
+2025-11-05T08:42:22.870891Z  INFO get_globs:scan_sources: tailwindcss_oxide::scanner: Discovering "/var/www/html/rag-agent/src/app"
+2025-11-05T08:42:22.871218Z  INFO get_globs:scan_sources: tailwindcss_oxide::scanner: Discovering "/var/www/html/rag-agent/src/components"
+2025-11-05T08:42:22.871621Z  INFO get_globs:scan_sources: tailwindcss_oxide::scanner: Discovering "/var/www/html/rag-agent/public"
+2025-11-05T08:42:22.871918Z  INFO get_globs:scan_sources: tailwindcss_oxide::scanner: exit
+2025-11-05T08:42:22.875014Z  INFO get_globs: tailwindcss_oxide::scanner: exit
